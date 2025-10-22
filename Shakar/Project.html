@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shakar Tahsin – Projects</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #0d1117;
+      color: #ddd;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    /* ==== Navigation ==== */
+    nav {
+      text-align: center;
+      background-color: #061627;
+      padding: 15px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 0 10px rgba(0, 123, 255, 0.2);
+      opacity: 0;
+      animation: fadeIn 1.2s ease forwards 0.4s;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 18px;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #00aaff;
+    }
+
+    /* ==== Projects Section ==== */
+    .projects {
+      max-width: 1000px;
+      margin: 60px auto;
+      background-color: #111827;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0, 123, 255, 0.1);
+      opacity: 0;
+      animation: fadeInUp 1.2s ease forwards 0.6s;
+    }
+
+    .projects h2 {
+      text-align: center;
+      font-size: 28px;
+      color: #00aaff;
+      border-bottom: 2px solid #007bff;
+      padding-bottom: 10px;
+      margin-bottom: 25px;
+    }
+
+    .projects .intro {
+      font-size: 17px;
+      line-height: 1.7;
+      color: #ddd;
+      text-align: justify;
+      margin-bottom: 30px;
+    }
+
+    /* ==== Grid Layout ==== */
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    /* ==== Card Style ==== */
+    .project-link {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .project-card {
+      position: relative;
+      background-color: #1a2234;
+      border-left: 4px solid #007bff;
+      border-radius: 10px;
+      padding: 20px;
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+      opacity: 0;
+      transform: translateY(40px);
+    }
+
+    .project-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 0 15px rgba(0, 123, 255, 0.3);
+    }
+
+    .project-card.show {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .project-card h3 {
+      color: #00aaff;
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .project-card p {
+      color: #ccc;
+      line-height: 1.6;
+      font-size: 15px;
+    }
+
+    /* ==== Hover Message ==== */
+    .hover-message {
+      position: absolute;
+      bottom: 10px;
+      right: 15px;
+      background-color: rgba(0, 123, 255, 0.85);
+      color: white;
+      font-size: 13px;
+      padding: 4px 8px;
+      border-radius: 6px;
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+
+    .project-card:hover .hover-message {
+      opacity: 1;
+    }
+
+    /* ==== Animations ==== */
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeIn {
+      0% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ==== Navigation ==== -->
+  <nav>
+    <a href="sha.html">Home</a>
+    <a href="#projects">Projects</a>
+  </nav>
+
+  <!-- ==== Projects Section ==== -->
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <p class="intro">
+      I have completed a range of <b>software</b> and <b>hardware</b> projects — from automation systems using microcontrollers 
+      to full desktop and mobile applications. These projects showcase my ability to combine technical knowledge and creative design 
+      to build useful, real-world solutions.
+    </p>
+
+    <div class="project-grid">
+
+      <!-- Face Recognition Door Lock -->
+      <a class="project-link" href="projects/face-recognition-door-lock.html">
+        <div class="project-card">
+          <h3>Face Recognition Door Lock System (ESP32)</h3>
+          <p>Smart door lock using facial recognition and ESP32 microcontroller to improve security and automation.</p>
+          <span class="hover-message">Click for more info</span>
+        </div>
+      </a>
+
+      <!-- Phone Signal Jammer -->
+      <a class="project-link" href="projects/signaljammer.html">
+        <div class="project-card">
+          <h3>Phone Signal (4G) Jammer</h3>
+          <p>Physics-based project demonstrating signal blocking and RF control for educational purposes.</p>
+          <span class="hover-message">Click for more info</span>
+        </div>
+      </a>
+
+      <!-- Automatic Cloth Collecting System -->
+      <a class="project-link" href="projects/clothcollecting.html">
+        <div class="project-card">
+          <h3>Automatic Cloth Collecting System</h3>
+          <p>Hardware project that uses sensors to detect and collect clothes automatically for home efficiency.</p>
+          <span class="hover-message">Click for more info</span>
+        </div>
+      </a>
+
+      <!-- Li-Fi Project -->
+      <a class="project-link" href="projects/Lifi.html">
+        <div class="project-card">
+          <h3>Light Fidelity (Li-Fi) Project</h3>
+          <p>Demonstration of visible light communication for fast data transfer using LED-based transmission.</p>
+          <span class="hover-message">Click for more info</span>
+        </div>
+      </a>
+
+      <!-- Smart Garage -->
+      <a class="project-link" href="projects/smartgarage.html">
+        <div class="project-card">
+          <h3>Smart Garage System</h3>
+          <p>Automated garage system that detects vehicle presence and controls doors using sensors.</p>
+          <span class="hover-message">Click for more info</span>
+        </div>
+      </a>
+
+      <!-- Smart Bridge -->
+      <a class="project-link" href="projects/smartbrdige.html">
+        <div class="project-card">
+          <h3>Smart Bridge System</h3>
+          <p>Sensor-based monitoring project that detects bridge vibration and notifies for safety alerts.</p>
+          <span class="hover-message">Click for more info</span>
+        </div>
+      </a>
+
+     
+
+      <!-- Post Office System -->
+      <a class="project-link" href="projects/postoffice.html">
+        <div class="project-card">
+          <h3>Post Office System (C# Desktop App)</h3>
+          <p>Full desktop application developed in C# for managing mail, staff, and tracking operations.</p>
+          <span class="hover-message">Click for more info</span>
+        </div>
+      </a>
+
+      <!-- Smart Supply Chain -->
+      <a class="project-link" href="projects/smarSaply.html">
+        <div class="project-card">
+          <h3>Smart Supply Chain System (C# Desktop App)</h3>
+          <p>A C# application that manages product flow, suppliers, and stock tracking efficiently.</p>
+          <span class="hover-message">Click for more info</span>
+        </div>
+      </a>
+
+      <!-- Algebra Solver Java -->
+      <a class="project-link" href="projects/aljebra.html">
+        <div class="project-card">
+          <h3>Algebra Problem Solver (Java)</h3>
+          <p>A Java-based program that automatically solves algebraic equations using OOP logic.</p>
+          <span class="hover-message">Click for more info</span>
+        </div>
+      </a>
+
+      <!-- Algebra Solver Dart -->
+      <a class="project-link" href="projects/algebradart.html">
+        <div class="project-card">
+          <h3>Algebra Problem Solver (Dart)</h3>
+          <p>Mobile-friendly version of the algebra solver built using Dart and Flutter interface concepts.</p>
+          <span class="hover-message">Click for more info</span>
+        </div>
+      </a>
+
+      <!-- Bidding Mobile App -->
+      <a class="project-link" href="projects/bid.html">
+        <div class="project-card">
+          <h3>Mobile App for Bidding Products</h3>
+          <p>Mobile app enabling users to post, browse, and bid on items interactively in real-time.</p>
+          <span class="hover-message">Click for more info</span>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ==== Scroll Animation Script ==== -->
+  <script>
+    const cards = document.querySelectorAll('.project-card');
+
+    const revealOnScroll = () => {
+      const triggerBottom = window.innerHeight * 0.85;
+      cards.forEach((card, index) => {
+        const cardTop = card.getBoundingClientRect().top;
+        if (cardTop < triggerBottom) {
+          setTimeout(() => {
+            card.classList.add('show');
+          }, index * 100); // slight delay for each card
+        }
+      });
+    };
+
+    window.addEventListener('scroll', revealOnScroll);
+    window.addEventListener('load', revealOnScroll);
+  </script>
+</body>
+</html>

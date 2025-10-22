@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Automatic Cloth Collecting System</title>
+  <style>
+    :root{
+      --bg: #0d1117;
+      --card: #111827;
+      --muted: #ccc;
+      --accent: #00aaff;
+      --accent-2: #007bff;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: var(--bg);
+      color: #ddd;
+      margin: 0;
+      padding: 30px;
+    }
+
+    a.back {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 15px;
+      display: inline-block;
+      margin-bottom: 20px;
+      transition: color 0.2s;
+    }
+    a.back:hover { color: var(--accent-2); }
+
+    .container {
+      max-width: 960px;
+      margin: auto;
+      background-color: var(--card);
+      padding: 36px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0,123,255,0.12);
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity .9s ease, transform .9s ease;
+    }
+    .container.show { opacity:1; transform: translateY(0); }
+
+    h1 { color: var(--accent); margin-top: 0; font-size: 26px; }
+    h3 { color: var(--accent); margin-top: 22px; }
+
+    p, li { color: #ccc; line-height: 1.7; font-size: 15px; }
+    ul { margin-left: 20px; }
+
+    .tech { display:inline-block; background:#1a2234; color:#cfe9ff; padding:6px 10px; border-radius:8px; margin:6px 6px 0 0; font-size:13px; }
+
+    .components-gallery {
+      display:flex;
+      flex-wrap:wrap;
+      gap:12px;
+      margin-top:12px;
+      justify-content:center;
+    }
+    .components-gallery img {
+      width:160px;
+      border-radius:8px;
+      box-shadow:0 6px 18px rgba(0,123,255,0.08);
+    }
+
+    .diagram {
+      text-align:center;
+      margin-top:14px;
+    }
+    .diagram img {
+      max-width:90%;
+      border-radius:10px;
+      box-shadow:0 8px 24px rgba(0,123,255,0.08);
+    }
+
+    .callout {
+      background:#0f1720;
+      border-left: 4px solid var(--accent);
+      padding:12px;
+      border-radius:8px;
+      color:#cfe9ff;
+      margin:16px 0;
+    }
+
+    .gallery {
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+      justify-content:center;
+      margin-top:12px;
+    }
+    .gallery img {
+      width:280px;
+      border-radius:10px;
+      box-shadow:0 8px 24px rgba(0,123,255,0.08);
+    }
+
+    /* small responsive tweaks */
+    @media (max-width:640px){
+      .components-gallery img { width:120px; }
+      .gallery img { width:100%; }
+      .container { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="back" href="../Project.html">← Back to Projects</a>
+
+  <div class="container" id="main">
+    <h1>Automatic Cloth Collecting System</h1>
+
+    <p>
+      This project provides an automated solution to protect clothes from unexpected rain by detecting rainfall and moving clothes
+      automatically into a covered area. It saves time and effort while ensuring garments remain dry — a practical home automation idea
+      combining sensors, microcontrollers and mechanical actuation.
+    </p>
+
+    <h3>Objectives</h3>
+    <ul>
+      <li>Automatically detect rainfall and trigger cloth collection to a safe covered area.</li>
+      <li>Minimize human intervention and reduce risk of wet clothes after unexpected weather changes.</li>
+      <li>Design a reliable, energy-efficient mechanism suitable for domestic use.</li>
+    </ul>
+
+    <h3>Core Components</h3>
+    <p>The system is built from a mix of hardware and control elements:</p>
+    <ul>
+      <li><strong>Rain sensor</strong> — detects presence of rainfall and outputs a signal when water is present.</li>
+      <li><strong>Microcontroller</strong> — receives the sensor signal and controls motors (e.g., Arduino or similar board).</li>
+      <li><strong>Motorized rail / pulley system</strong> — moves clothes between the drying area and covered/storage area.</li>
+      <li><strong>Power supply</strong> — rechargeable battery or AC source with regulation for stable operation.</li>
+      <li><strong>Covered area / retractable roof</strong> — protected space where clothes are moved for drying safety.</li>
+    </ul>
+
+    <div class="components-gallery" aria-label="components">
+      <!-- replace these filenames with your real images -->
+      <img src="rain.jpg" alt="Rain sensor">
+      <img src="ardino.jpg" alt="Microcontroller board">
+      <img src="micr.jpg" alt="Motorized rail">
+    
+     
+    </div>
+    <div style="text-align:center;color:#aaa;font-size:14px;margin-top:8px;">Figure 1 — Hardware components (replace placeholders with your images)</div>
+
+    <h3>Working Mechanism</h3>
+    <p>
+      The rain sensor continuously monitors for precipitation. When it detects rain, it sends a signal to the microcontroller.
+      The microcontroller activates the motorized rail/pulley to move clothes from the open drying area into the covered area.
+      The system can be configured to return the clothes to the drying position after a safe interval when no rain is detected.
+    </p>
+
+    <div class="diagram">
+      <img src="clothdiagram.jpg" alt="Block diagram for Automatic Cloth Collecting System">
+      <div style="color:#aaa;font-size:14px;margin-top:8px;">Figure 2 — Block diagram (replace with your diagram image)</div>
+    </div>
+
+    <h3>Advantages</h3>
+    <ul>
+      <li><strong>Weather-proofing:</strong> Protects clothes from unexpected rain.</li>
+      <li><strong>Convenience:</strong> Reduces need for constant monitoring and manual intervention.</li>
+      <li><strong>Energy efficient:</strong> Low power consumption for typical operation.</li>
+      <li><strong>Automatic operation:</strong> Runs autonomously once installed and configured.</li>
+      <li><strong>Durability:</strong> Built using weather-resistant materials for long-term use.</li>
+    </ul>
+
+    <h3>Challenges & Limitations</h3>
+    <ul>
+      <li>Dependence on continuous power — outages can disable the system unless battery backups are used.</li>
+      <li>Sensors require proper calibration and may be affected by dirt or environmental factors.</li>
+      <li>Installation complexity — mechanical alignment and robust mounting are necessary for reliable operation.</li>
+      <li>Maintenance requirements — motors and mechanical parts need periodic checks and servicing.</li>
+    </ul>
+
+    <h3>Future Enhancements</h3>
+    <ul>
+      <li><strong>Solar integration:</strong> Add solar panels and battery management to improve energy independence.</li>
+      <li><strong>Smartphone integration:</strong> Remote monitoring and manual override via a mobile app.</li>
+      <li><strong>Machine learning:</strong> Use simple ML for weather pattern prediction or to optimize timing.</li>
+      <li><strong>Multi-purpose design:</strong> Add sun-tracking features or extend the mechanism for other home automation tasks.</li>
+      <li><strong>Improved materials:</strong> Use waterproof and rust-proof materials for longer lifespan.</li>
+    </ul>
+
+   
+
+    <h3>Conclusion</h3>
+    <p>
+      The Automatic Cloth Collecting System offers a practical solution for protecting garments from sudden weather changes.
+      By combining rain detection with a motorized retrieval mechanism, it reduces manual work and improves convenience for everyday use.
+      With further enhancements such as solar power and remote control, the system can become even more robust and user-friendly.
+    </p>
+  </div>
+
+  <script>
+    // small entrance motion: reveal container on load
+    window.addEventListener('load', () => {
+      document.getElementById('main').classList.add('show');
+    });
+  </script>
+</body>
+</html>

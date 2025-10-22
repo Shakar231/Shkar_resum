@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Bridge System</title>
+
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #0d1117;
+      color: #ddd;
+      margin: 0;
+      padding: 30px;
+      overflow-x: hidden;
+    }
+
+    a.back {
+      color: #00aaff;
+      text-decoration: none;
+      font-size: 15px;
+      display: inline-block;
+      margin-bottom: 25px;
+      transition: color 0.3s;
+    }
+    a.back:hover { color: #007bff; }
+
+    .container {
+      max-width: 950px;
+      margin: auto;
+      background-color: #111827;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0, 123, 255, 0.15);
+      animation: fadeInUp 1.5s ease forwards;
+    }
+
+    h1, h3 {
+      color: #00aaff;
+      margin-top: 0;
+    }
+
+    p, li {
+      line-height: 1.7;
+      color: #ccc;
+    }
+
+    ul {
+      margin-left: 20px;
+    }
+
+    .team {
+      background-color: #1a2234;
+      padding: 12px 15px;
+      border-left: 4px solid #007bff;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+
+    .tech {
+      background: #1a2234;
+      display: inline-block;
+      color: #cfe9ff;
+      padding: 6px 10px;
+      border-radius: 8px;
+      margin: 5px 5px 0 0;
+      font-size: 14px;
+    }
+
+    .img-container {
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    .img-container img {
+      max-width: 90%;
+      border-radius: 10px;
+      margin-top: 15px;
+      box-shadow: 0 0 15px rgba(0, 123, 255, 0.25);
+      transition: transform 0.3s;
+    }
+
+    .img-container img:hover {
+      transform: scale(1.03);
+    }
+
+    .caption {
+      font-size: 14px;
+      color: #aaa;
+      margin-top: 5px;
+    }
+
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(30px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    .components-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 10px;
+    }
+
+    .components-gallery img {
+      width: 160px;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 123, 255, 0.25);
+      transition: transform 0.3s;
+    }
+
+    .components-gallery img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+
+<body>
+  <a href="../Project.html" class="back">← Back to Projects</a>
+
+  <div class="container">
+    <h1>Smart Bridge System</h1>
+
+    <div class="team">
+      <p><b>Team Member</b> Shakar Tahsin</p>
+      <p><b>Supervisor:</b> M. Belan Bapeer</p>
+    </div>
+
+    <p>
+      The <b>Smart Bridge System</b> is an innovative hardware project designed to monitor the 
+      safety and structural integrity of bridges using <b>sensors and automation</b>. 
+      The goal of this project is to enhance public safety by detecting unusual vibration, 
+      load, or tilt conditions and providing real-time alerts for preventive action.
+    </p>
+
+    <h3>Project Overview</h3>
+    <p>
+      The system uses <b>Arduino</b> as the main controller, connected to <b>vibration sensors</b> and 
+      <b>tilt sensors</b> mounted on the bridge model. If abnormal vibrations or angles are detected 
+      (which may indicate structural stress or instability), the system activates an <b>alarm buzzer</b> 
+      and turns on a <b>warning LED</b>. The data can also be displayed on an <b>LCD screen</b> to 
+      show the current bridge status.
+    </p>
+
+    <h3>Components & Materials</h3>
+    <ul>
+      <li>Arduino UNO (main microcontroller)</li>
+      <li>Vibration Sensor (to detect structural vibration)</li>
+      <li>Tilt Sensor (for angular detection)</li>
+      <li>LED Indicators</li>
+      <li>Piezo Buzzer for alerts</li>
+      <li>LCD Display for live status</li>
+      <li>Power supply and jumper wires</li>
+    </ul>
+
+    <div class="img-container">
+      <div class="components-gallery">
+        <img src="ardino.jpg" alt="Arduino Uno">
+        <img src="vibration_sensor.jpg" alt="Vibration Sensor">
+        <img src="tilt_sensor.jpg" alt="Tilt Sensor">
+        <img src="disp.jpg" alt="LCD Display">
+      </div>
+      <div class="caption">Figure 1: Main components used in the Smart Bridge System</div>
+    </div>
+
+    <h3>System Functionality</h3>
+    <p>
+      The sensors continuously monitor the bridge's condition. When vibrations exceed a certain 
+      threshold or if a tilt is detected, the Arduino triggers the buzzer and LEDs as visual 
+      and audible warnings. The LCD screen provides the current status, such as “Bridge Stable” 
+      or “Warning: Vibration Detected.” This ensures quick and effective detection of possible 
+      structural risks.
+    </p>
+
+    <div class="img-container">
+      <img src="bridgediagram.jpg" alt="Smart Bridge System Diagram">
+      <div class="caption">Figure 2: Block diagram illustrating sensor connections and data flow</div>
+    </div>
+
+    <h3>Technologies & Tools</h3>
+    <div>
+      <span class="tech">Arduino UNO</span>
+      <span class="tech">Vibration Sensor</span>
+      <span class="tech">Tilt Sensor</span>
+      <span class="tech">LCD Display</span>
+      <span class="tech">C / Arduino IDE</span>
+      <span class="tech">Buzzer & LED</span>
+    </div>
+
+    <h3>Results & Discussion</h3>
+    <p>
+      The <b>Smart Bridge System</b> successfully detected vibration changes and tilt angles 
+      in real-time. The alarm system responded instantly, ensuring immediate attention 
+      to potential hazards. This project demonstrates the importance of embedded systems 
+      in <b>structural safety monitoring</b> and smart infrastructure development.
+    </p>
+
+    <h3>Conclusion</h3>
+    <p>
+      By integrating sensors and automation, the <b>Smart Bridge System</b> provides a practical 
+      solution for early detection of possible structural failures. It serves as a prototype 
+      for real-world bridge monitoring systems and contributes to the vision of safer and 
+      smarter cities.
+    </p>
+  </div>
+</body>
+</html>

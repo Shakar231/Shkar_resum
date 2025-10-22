@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Supply Chain System (C# Desktop App)</title>
+
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #0d1117;
+      color: #ddd;
+      margin: 0;
+      padding: 30px;
+    }
+
+    a.back {
+      color: #00aaff;
+      text-decoration: none;
+      font-size: 15px;
+      display: inline-block;
+      margin-bottom: 25px;
+      transition: color 0.3s;
+    }
+    a.back:hover { color: #007bff; }
+
+    .container {
+      max-width: 950px;
+      margin: auto;
+      background-color: #111827;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0, 123, 255, 0.15);
+      animation: fadeInUp 1s ease;
+    }
+
+    h1 {
+      color: #00aaff;
+      margin-top: 0;
+      text-align: center;
+    }
+
+    h3 {
+      color: #00aaff;
+      margin-top: 25px;
+    }
+
+    p, li {
+      line-height: 1.7;
+      color: #ccc;
+    }
+
+    ul {
+      margin-left: 20px;
+    }
+
+    .tech {
+      background: #1a2234;
+      display: inline-block;
+      color: #cfe9ff;
+      padding: 6px 10px;
+      border-radius: 8px;
+      margin: 5px 5px 0 0;
+      font-size: 14px;
+    }
+
+    .img-container {
+      text-align: center;
+      margin-top: 25px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      justify-items: center;
+      margin-top: 20px;
+    }
+
+    .gallery-item {
+      background: #000;
+      border-radius: 15px;
+      border: 4px solid #007bff;
+      padding: 8px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 0 20px rgba(0, 123, 255, 0.15);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      border-radius: 10px;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 20px rgba(0, 123, 255, 0.3);
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.05);
+    }
+
+    .caption {
+      font-size: 14px;
+      color: #aaa;
+      margin-top: 10px;
+      text-align: center;
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+  <a href="../Project.html" class="back">← Back to Projects</a>
+
+  <div class="container">
+    <h1>Smart Supply Chain System (C# Desktop Application)</h1>
+
+    <p>
+      The <b>Smart Supply Chain System</b> is a comprehensive desktop application developed in <b>C#</b> for managing product flow, supplier relationships, and inventory operations efficiently.  
+      Designed with a <b>SQL Server database</b>, the system automates core supply chain tasks, minimizes manual errors, and provides real-time insights into logistics and product tracking.
+    </p>
+
+    <h3>Project Overview</h3>
+    <p>
+      This system integrates inventory management, supplier control, and order processing into one unified interface.  
+      Built as a <b>desktop application</b> using <b>Windows Forms (WinForms)</b>, it’s optimized for business and warehouse use — offering both speed and reliability.  
+      The database ensures seamless data consistency and provides secure access for different user roles.
+    </p>
+
+    <h3>Key Features</h3>
+    <ul>
+      <li>Supplier and customer management with full CRUD functionality.</li>
+      <li>Inventory tracking with real-time product quantity updates.</li>
+      <li>Order and invoice generation using SQL-based reporting.</li>
+      <li>Admin control panel for adding, editing, and removing users.</li>
+      <li>Visual dashboards for quick overview of stock and supply performance.</li>
+      <li>Backup and restore system to protect business data.</li>
+    </ul>
+
+    <h3>Technologies & Tools</h3>
+    <div>
+      <span class="tech">C#</span>
+      <span class="tech">.NET Framework</span>
+      <span class="tech">Windows Forms</span>
+      <span class="tech">SQL Server</span>
+      <span class="tech">ADO.NET</span>
+      <span class="tech">Object-Oriented Programming (OOP)</span>
+    </div>
+
+    <h3>Database Integration</h3>
+    <p>
+      The backend uses <b>SQL Server</b> for structured data management, enabling secure and efficient data handling across modules.  
+      The system supports advanced <b>queries, joins, and stored procedures</b> to manage relationships between suppliers, customers, and stock levels.
+    </p>
+
+    <h3>System Interface Gallery</h3>
+    <div class="gallery">
+      <div class="gallery-item"><img src="supply1.jpg" alt="Smart Supply Chain Interface 1"></div>
+      <div class="gallery-item"><img src="supply2.jpg" alt="Smart Supply Chain Interface 2"></div>
+      <div class="gallery-item"><img src="supply3.jpg" alt="Smart Supply Chain Interface 3"></div>
+      <div class="gallery-item"><img src="supply4.jpg" alt="Smart Supply Chain Interface 4"></div>
+    </div>
+    <div class="caption">Figure 1: Interface previews of the Smart Supply Chain System</div>
+
+    <h3>My Role & Responsibilities</h3>
+    <p>
+      I led the development of the full system architecture, including <b>UI design, database modeling, and back-end logic</b>.  
+      I handled the SQL connection setup, form creation, and report generation while ensuring smooth database synchronization.  
+      Additionally, I implemented data validation and exception handling for a stable and secure application.
+    </p>
+
+    <h3>Results & Outcomes</h3>
+    <p>
+      The project successfully provided a <b>fast and efficient management system</b> for inventory and supply operations.  
+      It reduced manual input time, improved stock accuracy, and enhanced the company’s ability to monitor supplier performance in real time.  
+      This project reflects my skills in <b>C# development, database design, and full system implementation</b>.
+    </p>
+  </div>
+</body>
+</html>

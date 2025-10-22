@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Garage System</title>
+
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #0d1117;
+      color: #ddd;
+      margin: 0;
+      padding: 30px;
+      overflow-x: hidden;
+    }
+
+    a.back {
+      color: #00aaff;
+      text-decoration: none;
+      font-size: 15px;
+      display: inline-block;
+      margin-bottom: 25px;
+      transition: color 0.3s;
+    }
+    a.back:hover { color: #007bff; }
+
+    .container {
+      max-width: 950px;
+      margin: auto;
+      background-color: #111827;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0, 123, 255, 0.15);
+      animation: fadeInUp 1.5s ease forwards;
+    }
+
+    h1, h3 {
+      color: #00aaff;
+      margin-top: 0;
+    }
+
+    p, li {
+      line-height: 1.7;
+      color: #ccc;
+    }
+
+    ul {
+      margin-left: 20px;
+    }
+
+    .team {
+      background-color: #1a2234;
+      padding: 12px 15px;
+      border-left: 4px solid #007bff;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+
+    .tech {
+      background: #1a2234;
+      display: inline-block;
+      color: #cfe9ff;
+      padding: 6px 10px;
+      border-radius: 8px;
+      margin: 5px 5px 0 0;
+      font-size: 14px;
+    }
+
+    .img-container {
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    .img-container img {
+      max-width: 90%;
+      border-radius: 10px;
+      margin-top: 15px;
+      box-shadow: 0 0 15px rgba(0, 123, 255, 0.25);
+      transition: transform 0.3s;
+    }
+
+    .img-container img:hover {
+      transform: scale(1.03);
+    }
+
+    .caption {
+      font-size: 14px;
+      color: #aaa;
+      margin-top: 5px;
+    }
+
+    /* Fade Animation */
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(30px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Components gallery */
+    .components-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 10px;
+    }
+
+    .components-gallery img {
+      width: 160px;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 123, 255, 0.25);
+      transition: transform 0.3s;
+    }
+
+    .components-gallery img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+
+<body>
+  <a href="../Project.html" class="back">← Back to Projects</a>
+
+  <div class="container">
+    <h1>Smart Garage System</h1>
+
+    <div class="team">
+      <p><b>Team Member:</b> Shakar Tahsin</p>
+      <p><b>Supervisor:</b> M. Belan Bapeer</p>
+    </div>
+
+    <p>
+      The <b>Smart Garage System</b> is an automation project that integrates <b>hardware and software</b> 
+      to create a convenient and efficient parking management solution. Using an <b>Arduino microcontroller</b>, 
+      <b>IR sensors</b>, a <b>servo motor</b>, and an <b>LCD display</b>, the system monitors parking availability 
+      and controls vehicle access automatically. This design helps manage parking spaces efficiently while 
+      providing real-time feedback to users.
+    </p>
+
+    <h3>Project Overview</h3>
+    <p>
+      The smart garage detects vehicle presence at the entrance using <b>IR sensors</b>. When a car is detected, 
+      the <b>servo motor</b> lifts the barrier to allow entry and updates the <b>LCD display</b> with current 
+      parking status. Once the car passes, the servo lowers the barrier. This automation enhances parking 
+      efficiency and prevents manual errors in space management.
+    </p>
+
+    <h3>Components & Materials</h3>
+    <ul>
+      <li>Arduino Uno (main microcontroller)</li>
+      <li>IR Sensors for car detection</li>
+      <li>Servo Motor for gate control</li>
+      <li>LCD Display for parking status</li>
+      <li>Buzzer for alerts</li>
+      <li>Resistors, wires, and power supply</li>
+    </ul>
+
+    <div class="img-container">
+      <div class="components-gallery">
+        <img src="ardino.jpg" alt="Arduino Uno">
+        <img src="ir.jpg" alt="IR Sensor">
+        <img src="smartgarage.jpg" alt="Servo Motor">
+        <img src="disp.jpg" alt="LCD Display">
+      </div>
+      <div class="caption">Figure 1: Main components used in the Smart Garage System</div>
+    </div>
+
+    <h3>How It Works</h3>
+    <p>
+      The IR sensors continuously scan the entry and exit zones. When a car is detected at the entrance, 
+      the Arduino triggers the servo motor to open the gate and simultaneously updates the parking count on the LCD. 
+      When the vehicle exits, the count decreases and the gate automatically closes. This process ensures smooth 
+      traffic flow and efficient use of parking space.
+    </p>
+
+    <div class="img-container">
+      <img src="smrtdiagram.jpg" alt="Smart Garage System Diagram">
+      <div class="caption">Figure 2: System Block Diagram showing component connections</div>
+    </div>
+
+    <h3>Technologies & Tools</h3>
+    <div>
+      <span class="tech">Arduino UNO</span>
+      <span class="tech">IR Sensor</span>
+      <span class="tech">Servo Motor</span>
+      <span class="tech">LCD Display</span>
+      <span class="tech">C / Arduino IDE</span>
+    </div>
+
+    <h3>Conclusion</h3>
+    <p>
+      The <b>Smart Garage System</b> combines electronics and software to demonstrate how technology can simplify 
+      daily tasks. By automating the parking process, it reduces congestion, improves user experience, and 
+      sets the foundation for more advanced smart city applications. This project highlights how simple components 
+      can be integrated to create effective real-world solutions.
+    </p>
+  </div>
+</body>
+</html>

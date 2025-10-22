@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact – Shakar Tahsin</title>
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    :root {
+      --bg: #0a0f1a;
+      --card: rgba(17, 24, 39, 0.85);
+      --accent: #00aaff;
+      --accent2: #007bff;
+      --text: #e5e5e5;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #0d1117, #08101e);
+      color: var(--text);
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      font-size: 32px;
+      color: var(--accent);
+      margin-bottom: 15px;
+      text-align: center;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeInUp 1s ease forwards;
+    }
+
+    p.subtitle {
+      text-align: center;
+      color: #aaa;
+      margin-bottom: 35px;
+      font-size: 16px;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeInUp 1.2s ease forwards;
+    }
+
+    .contact-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      max-width: 1000px;
+      padding: 20px;
+      opacity: 0;
+      transform: translateY(40px);
+      animation: fadeInUp 1.4s ease forwards;
+    }
+
+    .contact-card {
+      background: var(--card);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      padding: 25px;
+      width: 250px;
+      text-align: center;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 20px rgba(0, 123, 255, 0.1);
+      transition: transform 0.4s, box-shadow 0.4s, background 0.3s;
+      cursor: pointer;
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 25px rgba(0, 123, 255, 0.3);
+      background: rgba(17, 24, 39, 0.95);
+    }
+
+    .contact-card i {
+      font-size: 35px;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .contact-card h3 {
+      font-size: 18px;
+      color: var(--accent2);
+      margin-bottom: 6px;
+    }
+
+    .contact-card p {
+      color: #ccc;
+      font-size: 15px;
+      line-height: 1.5;
+      margin: 0;
+      word-wrap: break-word;
+    }
+
+    /* Back Button */
+    a.back {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 15px;
+      transition: color 0.3s;
+    }
+    a.back:hover { color: var(--accent2); }
+
+    /* Animation */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 700px) {
+      body { padding: 20px; }
+      .contact-card { width: 90%; }
+    }
+  </style>
+</head>
+<body>
+  <a href="sha.html" class="back">← Back to Home</a>
+
+  <h1>Contact Me</h1>
+  <p class="subtitle">Click on any option below to reach me directly.</p>
+
+  <div class="contact-container">
+
+    <!-- Phone 1 -->
+    <a href="tel:+9647508938099" class="contact-card">
+      <i class="fa-solid fa-phone"></i>
+      <h3>Phone (Iraq)</h3>
+      <p>0750 893 8099</p>
+    </a>
+
+    <!-- Phone 2 -->
+    <a href="tel:+79965690663" class="contact-card">
+      <i class="fa-solid fa-phone-volume"></i>
+      <h3>Phone (Russia)</h3>
+      <p>+7 (996) 569 0663</p>
+    </a>
+
+    <!-- Email 1 -->
+    <a href="mailto:shakarsadik6@gmail.com" class="contact-card">
+      <i class="fa-solid fa-envelope"></i>
+      <h3>Email (Main)</h3>
+      <p>shakarsadik6@gmail.com</p>
+    </a>
+
+    <!-- Email 2 -->
+    <a href="mailto:shakar3@yandex.com" class="contact-card">
+      <i class="fa-solid fa-envelope-open"></i>
+      <h3>Email (Alt)</h3>
+      <p>shakar3@yandex.com</p>
+    </a>
+
+    <!-- Address -->
+    <a href="https://www.google.com/maps/search/?api=1&query=Miran+City+A4+17+70+Sulaimani" target="_blank" class="contact-card">
+      <i class="fa-solid fa-location-dot"></i>
+      <h3>Address</h3>
+      <p>Miran City, A4/17/70</p>
+      <p>Sulaimani, Iraq</p>
+    </a>
+
+    <!-- Facebook -->
+    <a href="https://www.facebook.com/shakar.tahseen?mibextid=ZbWKwL" target="_blank" class="contact-card">
+      <i class="fa-brands fa-facebook"></i>
+      <h3>Facebook</h3>
+      <p>facebook.com/shakar.tahseen</p>
+    </a>
+
+  </div>
+</body>
+</html>

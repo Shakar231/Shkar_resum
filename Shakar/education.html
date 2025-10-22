@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Education & Achievements – Shakar Tahsin</title>
+
+  <style>
+    :root {
+      --bg: #0d1117;
+      --card: #111827;
+      --accent: #00aaff;
+      --accent2: #007bff;
+      --text: #ddd;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 30px;
+      overflow-x: hidden;
+    }
+
+    a.back {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 15px;
+      display: inline-block;
+      margin-bottom: 25px;
+      transition: color 0.3s;
+    }
+    a.back:hover { color: var(--accent2); }
+
+    h1 {
+      text-align: center;
+      color: var(--accent);
+      font-size: 28px;
+      margin-bottom: 40px;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeInUp 1s ease forwards;
+    }
+
+    /* Container Animation */
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .card {
+      background-color: var(--card);
+      border-radius: 12px;
+      padding: 25px 30px;
+      box-shadow: 0 0 20px rgba(0, 123, 255, 0.1);
+      transition: transform 0.4s ease, box-shadow 0.4s ease, opacity 0.8s ease;
+      position: relative;
+      overflow: hidden;
+      opacity: 0;
+      transform: translateY(30px);
+    }
+
+    .card.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 0 25px rgba(0, 123, 255, 0.25);
+    }
+
+    .card h2 {
+      color: var(--accent);
+      font-size: 22px;
+      margin-bottom: 8px;
+    }
+
+    .card h3 {
+      color: #fff;
+      font-size: 18px;
+      margin-top: 10px;
+    }
+
+    .card p {
+      color: #ccc;
+      line-height: 1.6;
+      font-size: 15px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #1a2234;
+      color: #cfe9ff;
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 13px;
+      margin-right: 6px;
+    }
+
+    .achievements {
+      list-style: none;
+      padding-left: 20px;
+      margin-top: 10px;
+    }
+
+    .achievements li::before {
+      content: "🏅 ";
+      color: var(--accent);
+    }
+
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(30px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 600px) {
+      body { padding: 20px; }
+      .card { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <a href="sha.html" class="back">← Back to Home</a>
+  <h1>Education & Achievements</h1>
+
+  <div class="container" id="educationContainer">
+
+    <!-- University -->
+    <div class="card">
+      <h2>Tishk International University (TIU) – Sulaimani</h2>
+      <p>
+        <span class="badge">2023 – Present</span>
+        <span class="badge">Sulaimani, Iraq</span>
+      </p>
+      <p>
+        Currently a <b>third-stage student</b> in the <b>Department of Computer Engineering</b> at Tishk International University.
+        My studies focus on <b>programming, embedded systems, software development, and digital logic design</b>.
+      </p>
+    </div>
+
+    <!-- Pre-University -->
+    <div class="card">
+      <h2>Yaroslav-the-Wise Novgorod State University</h2>
+      <p>
+        <span class="badge">2022 – 2023</span>
+        <span class="badge">Novgorod, Russia</span>
+      </p>
+      <p>
+        Completed a <b>Pre-University Preparation Program</b> that included foundation courses in physics, mathematics,
+        and Russian language. This experience expanded my academic readiness and strengthened my problem-solving skills.
+      </p>
+    </div>
+
+    <!-- Achievements -->
+    <div class="card">
+      <h2>Academic Achievements</h2>
+      <ul class="achievements">
+        <li><b>First Place</b> in the <b>Physics Olympiad (2023)</b> – Yaroslav-the-Wise Novgorod State University</li>
+        <li><b>Third Place</b> in the <b>Mathematics Olympiad (2023)</b> – Yaroslav-the-Wise Novgorod State University</li>
+      </ul>
+      <p>
+        These awards demonstrate strong analytical thinking and perseverance in scientific problem-solving.
+      </p>
+    </div>
+
+    <!-- Training -->
+    <div class="card">
+      <h2>Additional Training & Certifications</h2>
+
+      <h3>UI / UX Design Course</h3>
+      <p>
+        Completed a <b>UI / UX Design Training Course</b> at the <b>China Studies Center</b>, University of Sulaimani.
+        Developed skills in interface design, prototyping, and user experience analysis using tools like Figma and Adobe XD.
+      </p>
+
+      <h3>Basic Cyber Security Course</h3>
+      <p>
+        Gained foundational knowledge of <b>cyber security principles</b>, including data protection, password security, and
+        identifying common cyber threats. The course enhanced my awareness of secure system design and online safety.
+      </p>
+    </div>
+
+  </div>
+
+  <script>
+    // Scroll animation for each card
+    const cards = document.querySelectorAll(".card");
+    const revealOnScroll = () => {
+      const triggerBottom = window.innerHeight * 0.85;
+      cards.forEach(card => {
+        const boxTop = card.getBoundingClientRect().top;
+        if (boxTop < triggerBottom) {
+          card.classList.add("show");
+        }
+      });
+    };
+    window.addEventListener("scroll", revealOnScroll);
+    window.addEventListener("load", revealOnScroll);
+  </script>
+</body>
+</html>

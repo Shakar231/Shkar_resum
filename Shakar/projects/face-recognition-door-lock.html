@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Face Recognition Door Lock System (ESP32)</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #0d1117;
+      color: #ddd;
+      margin: 0;
+      padding: 30px;
+    }
+
+    a.back {
+      color: #00aaff;
+      text-decoration: none;
+      font-size: 15px;
+      display: inline-block;
+      margin-bottom: 25px;
+      transition: color 0.3s;
+    }
+
+    a.back:hover {
+      color: #007bff;
+    }
+
+    .container {
+      max-width: 950px;
+      margin: auto;
+      background-color: #111827;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0, 123, 255, 0.15);
+    }
+
+    h1 {
+      color: #00aaff;
+      margin-top: 0;
+    }
+
+    h3 {
+      color: #00aaff;
+      margin-top: 25px;
+    }
+
+    p, li {
+      line-height: 1.7;
+      color: #ccc;
+    }
+
+    ul {
+      margin-left: 20px;
+    }
+
+    .tech {
+      background: #1a2234;
+      display: inline-block;
+      color: #cfe9ff;
+      padding: 6px 10px;
+      border-radius: 8px;
+      margin: 5px 5px 0 0;
+      font-size: 14px;
+    }
+
+    .img-container {
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    .img-container img {
+      max-width: 90%;
+      border-radius: 10px;
+      margin-top: 15px;
+      box-shadow: 0 0 15px rgba(0, 123, 255, 0.25);
+      transition: transform 0.3s;
+    }
+
+    .img-container img:hover {
+      transform: scale(1.03);
+    }
+
+    .caption {
+      font-size: 14px;
+      color: #aaa;
+      margin-top: 5px;
+    }
+
+    /* ==== Components Gallery ==== */
+    .components-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 10px;
+    }
+
+    .components-gallery img {
+      width: 160px; /* smaller size for multiple images */
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 123, 255, 0.25);
+      transition: transform 0.3s;
+    }
+
+    .components-gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .gallery img {
+      width: 280px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0, 123, 255, 0.25);
+      transition: transform 0.3s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.03);
+    }
+  </style>
+</head>
+
+<body>
+  <a href="../Project.html" class="back">← Back to Projects</a>
+
+  <div class="container">
+    <h1>Face Recognition Door Lock System Using ESP32</h1>
+
+    <p>
+      The <b>Face Recognition Door Lock System</b> is an advanced project that combines
+      <b>physics, electronics, and software engineering</b> to create a secure and intelligent
+      door locking mechanism. The system uses an <b>ESP32 microcontroller</b> equipped with a
+      <b>camera module</b> to detect and recognize faces. When an authorized person is
+      identified, the ESP32 triggers a <b>servo motor</b> to unlock the door automatically.
+    </p>
+
+    <p>
+      This project was developed as part of my <b>Physics project</b> and demonstrates how
+      embedded systems and computer vision can be applied to real-world security solutions.
+      It focuses on automation, efficiency, and user convenience through image recognition
+      and IoT technology.
+    </p>
+
+    <h3>Objectives</h3>
+    <ul>
+      <li>Design and implement a secure, face-based access control system.</li>
+      <li>Integrate camera, servo motor, and ESP32 for real-time operation.</li>
+      <li>Develop reliable recognition with minimal error rate and delay.</li>
+    </ul>
+
+    <h3>Technologies & Tools</h3>
+    <div>
+      <span class="tech">ESP32</span>
+      <span class="tech">Camera Module</span>
+      <span class="tech">C / Arduino IDE</span>
+      <span class="tech">Servo Motor</span>
+      <span class="tech">OpenCV</span>
+      <span class="tech">AForge.NET</span>
+    </div>
+
+    <h3>Hardware Components</h3>
+    <p>
+      The system’s hardware was carefully assembled using the following components:
+    </p>
+    <ul>
+      <li>ESP32 Development Board (main controller)</li>
+      <li>ESP32-CAM module for real-time face detection</li>
+      <li>Micro servo motor (for door actuation)</li>
+      <li>Relay module for power control</li>
+      <li>Breadboard and jumper wires for circuit connections</li>
+      <li>5V regulated power supply</li>
+    </ul>
+
+    <!-- Components Images -->
+    <div class="img-container">
+      <div class="components-gallery">
+        <img src="esp32cam.jpg" alt="ESP32-CAM module">
+        <img src="lock.jpg" alt="Servo motor">
+        <img src="trans.jpg" alt="Relay module">
+        <img src="adapter.jpg" alt="Power supply module">
+        <img src="rigu.jpg" alt="Jumper wires and breadboard">
+      </div>
+      <div class="caption">Figure 1: Hardware components used in the system</div>
+    </div>
+
+    <h3>Block Diagram</h3>
+    <p>
+      The following block diagram illustrates how the ESP32, camera, servo, and power supply
+      interact within the system to achieve seamless face-based door control.
+    </p>
+
+    <div class="img-container">
+      <img src="diagram.jpg" alt="Block diagram of Face Recognition Door Lock System">
+      <div class="caption">Figure 2: Block diagram representing the system workflow</div>
+    </div>
+
+    <h3>My Role & Implementation</h3>
+    <p>
+      I was responsible for both <b>hardware assembly</b> and <b>software programming</b>.
+      I configured the ESP32 camera module for image capture, trained the recognition logic,
+      and programmed the servo motor control for unlocking mechanisms. Additionally, I handled
+      circuit design, calibration, and testing to ensure smooth and accurate operation.
+    </p>
+
+    <h3>Challenges & Solutions</h3>
+    <ul>
+      <li><b>Lighting sensitivity:</b> Adjusted camera exposure and added preprocessing to stabilize detection in different light conditions.</li>
+      <li><b>Recognition delay:</b> Optimized face matching algorithm and data transfer speed to achieve response times under 2 seconds.</li>
+      <li><b>Power fluctuations:</b> Designed a stable power supply circuit with filtering capacitors to maintain consistent operation.</li>
+    </ul>
+
+    <h3>Results & Outcome</h3>
+    <p>
+      The system successfully identified authorized users with a recognition accuracy above
+      <b>90%</b> and demonstrated fast, reliable door unlocking within real-time constraints.
+      It provided an efficient, low-cost alternative to commercial biometric systems.
+    </p>
+
+    <h3>Future Improvements</h3>
+    <p>
+      Future development includes integrating a <b>Wi-Fi-based control panel</b> for remote
+      management, <b>cloud storage</b> for face data, and a <b>mobile application</b> for
+      access logging and system monitoring.
+    </p>
+
+    
+  </div>
+</body>
+</html>

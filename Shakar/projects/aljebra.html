@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Algebra Problem Solver (Java)</title>
+
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #0d1117;
+      color: #ddd;
+      margin: 0;
+      padding: 30px;
+      overflow-x: hidden;
+    }
+
+    a.back {
+      color: #00aaff;
+      text-decoration: none;
+      font-size: 15px;
+      display: inline-block;
+      margin-bottom: 25px;
+      transition: color 0.3s;
+    }
+    a.back:hover { color: #007bff; }
+
+    .container {
+      max-width: 950px;
+      margin: auto;
+      background-color: #111827;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0, 123, 255, 0.15);
+      animation: fadeInUp 1.5s ease forwards;
+    }
+
+    h1, h3 {
+      color: #00aaff;
+      margin-top: 0;
+    }
+
+    p, li {
+      line-height: 1.7;
+      color: #ccc;
+    }
+
+    ul {
+      margin-left: 20px;
+    }
+
+    .tech {
+      background: #1a2234;
+      display: inline-block;
+      color: #cfe9ff;
+      padding: 6px 10px;
+      border-radius: 8px;
+      margin: 5px 5px 0 0;
+      font-size: 14px;
+    }
+
+    .img-container {
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    .img-container img {
+      max-width: 90%;
+      border-radius: 10px;
+      margin-top: 15px;
+      box-shadow: 0 0 15px rgba(0, 123, 255, 0.25);
+      transition: transform 0.3s;
+    }
+
+    .img-container img:hover {
+      transform: scale(1.03);
+    }
+
+    .caption {
+      font-size: 14px;
+      color: #aaa;
+      margin-top: 5px;
+    }
+
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(30px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    .components-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 10px;
+    }
+
+    .components-gallery img {
+      width: 160px;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 123, 255, 0.25);
+      transition: transform 0.3s;
+    }
+
+    .components-gallery img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+
+<body>
+  <a href="../Project.html" class="back">← Back to Projects</a>
+
+  <div class="container">
+    <h1>Algebra Problem Solver (Java)</h1>
+
+    <p>
+      The <b>Algebra Problem Solver</b> is a Java-based desktop application designed to 
+      help students and professionals solve <b>linear and quadratic equations</b> efficiently.  
+      It applies mathematical logic, algebraic formulas, and a clean graphical interface 
+      to deliver instant results.
+    </p>
+
+    <h3>Project Overview</h3>
+    <p>
+      The application allows users to input equations or coefficients, and the program automatically 
+      calculates the solution using <b>predefined algebraic formulas</b>. It provides both 
+      <b>step-by-step solutions</b> and <b>final results</b>, making it a useful educational tool.
+      The goal of this project is to simplify mathematical computations while offering an 
+      intuitive experience for learners.
+    </p>
+
+    <h3>Features</h3>
+    <ul>
+      <li>Solves linear and quadratic equations</li>
+      <li>Supports both real and complex roots</li>
+      <li>User-friendly GUI with input validation</li>
+      <li>Displays step-by-step solving process</li>
+      <li>Instant results display with clear formatting</li>
+    </ul>
+
+    <h3>Program Structure</h3>
+    <p>
+      The project is implemented using <b>Object-Oriented Programming (OOP)</b> principles.  
+      The logic is divided into classes that handle user input, mathematical computation, 
+      and interface rendering separately.  
+      This makes the system easy to maintain, extend, and debug.
+    </p>
+
+    <div class="img-container">
+      <div class="components-gallery">
+        <img src="algebra_gui.jpg" alt="Algebra Solver GUI">
+        <img src="algebra_equation.jpg" alt="Equation Solving Process">
+        <img src="algebra_result.jpg" alt="Output Window">
+      </div>
+      <div class="caption">Figure 1: GUI layout and result visualization of the Java Algebra Solver</div>
+    </div>
+
+    <h3>Technologies & Tools</h3>
+    <div>
+      <span class="tech">Java</span>
+      <span class="tech">OOP</span>
+      <span class="tech">Swing GUI</span>
+      <span class="tech">NetBeans</span>
+      <span class="tech">Math Libraries</span>
+    </div>
+
+    <h3>Algorithm Example</h3>
+    <p>
+      The application uses the quadratic formula:
+      <code>x = (-b ± √(b² - 4ac)) / 2a</code>  
+      The logic checks for negative discriminants to handle complex roots, 
+      ensuring that every equation has a valid output representation.
+    </p>
+
+    <div class="img-container">
+      <img src="algebra_formula.jpg" alt="Quadratic Formula Diagram">
+      <div class="caption">Figure 2: Algorithmic logic for solving quadratic equations</div>
+    </div>
+
+    <h3>Results</h3>
+    <p>
+      The <b>Algebra Problem Solver</b> successfully handles a wide range of equation inputs 
+      and delivers accurate results within milliseconds. It simplifies manual calculations 
+      and provides an accessible interface for students learning algebraic principles.
+    </p>
+
+    <h3>Future Enhancements</h3>
+    <ul>
+      <li>Add support for polynomial equations of higher degree</li>
+      <li>Integrate graph plotting for equation visualization</li>
+      <li>Create an Android version using JavaFX or Flutter</li>
+    </ul>
+
+    <h3>Conclusion</h3>
+    <p>
+      This project showcases how <b>Java programming</b> and mathematical logic can be 
+      combined to create an intelligent, educational application.  
+      It demonstrates structured problem-solving, code efficiency, and user interface design.
+    </p>
+  </div>
+</body>
+</html>

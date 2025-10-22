@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Certifications – Shakar Tahsin</title>
+
+  <style>
+    :root {
+      --bg: #0d1117;
+      --card: #111827;
+      --accent: #00aaff;
+      --accent2: #007bff;
+      --text: #ddd;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      margin: 0;
+      padding: 30px;
+      overflow-x: hidden;
+    }
+
+    a.back {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 15px;
+      display: inline-block;
+      margin-bottom: 25px;
+      transition: color 0.3s;
+    }
+    a.back:hover { color: var(--accent2); }
+
+    h1 {
+      text-align: center;
+      color: var(--accent);
+      font-size: 28px;
+      margin-bottom: 40px;
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeInUp 1s ease forwards;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+    }
+
+    .card {
+      background-color: var(--card);
+      border-radius: 12px;
+      padding: 25px 30px;
+      box-shadow: 0 0 20px rgba(0, 123, 255, 0.1);
+      transition: transform 0.4s ease, box-shadow 0.4s ease, opacity 0.8s ease;
+      position: relative;
+      overflow: hidden;
+      opacity: 0;
+      transform: translateY(30px);
+    }
+
+    .card.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 0 25px rgba(0, 123, 255, 0.25);
+    }
+
+    .card h2 {
+      color: var(--accent);
+      font-size: 22px;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: #ccc;
+      line-height: 1.6;
+      font-size: 15px;
+    }
+
+    .certificate-img {
+      text-align: center;
+      margin-top: 15px;
+    }
+
+    .certificate-img img {
+      width: 80%;
+      max-width: 600px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0, 123, 255, 0.3);
+      margin-top: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    .certificate-img img:hover {
+      transform: scale(1.03);
+    }
+
+    .caption {
+      font-size: 14px;
+      color: #aaa;
+      margin-top: 8px;
+    }
+
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(30px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 600px) {
+      body { padding: 20px; }
+      .card { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <a href="sha.html" class="back">← Back to Home</a>
+  <h1>Certifications & Awards</h1>
+
+  <div class="container" id="certContainer">
+
+    <!-- Preparation University Certificate -->
+    <div class="card">
+      <h2>Pre-University Preparation Certificate</h2>
+      <p>
+        Awarded by <b>Yaroslav-the-Wise Novgorod State University (Russia)</b> upon successful completion of the pre-university program (2022–2023).  
+        This program strengthened my academic foundation in science, mathematics, and technical disciplines.
+      </p>
+      <div class="certificate-img">
+        <img src="Rusiian_language (1).jpg" alt="Pre-University Certificate">
+        <div class="caption">Certificate of Completion – Pre-University Program, Novgorod State University</div>
+      </div>
+    </div>
+
+    <!-- Physics Olympiad -->
+    <div class="card">
+      <h2>Physics Olympiad – First Place (2023)</h2>
+      <p>
+        Achieved <b>First Place</b> in the Physics Olympiad at <b>Yaroslav-the-Wise Novgorod State University</b>.  
+        Recognized for outstanding understanding of physical concepts and experimental application.
+      </p>
+      <div class="certificate-img">
+        <img src="phisic_olmpiad (1).jpg" alt="Physics Olympiad Certificate">
+        <div class="caption">First Place Award – Physics Olympiad 2023</div>
+      </div>
+    </div>
+
+    <!-- Math Olympiad -->
+    <div class="card">
+      <h2>Mathematics Olympiad – Third Place (2023)</h2>
+      <p>
+        Awarded <b>Third Place</b> in the Mathematics Olympiad held at <b>Yaroslav-the-Wise Novgorod State University</b>.  
+        This achievement reflects strong analytical and problem-solving skills.
+      </p>
+      <div class="certificate-img">
+        <img src="matmatic_olmpiad (1).jpg" alt="Mathematics Olympiad Certificate">
+        <div class="caption">Third Place Award – Mathematics Olympiad 2023</div>
+      </div>
+    </div>
+
+    <!-- UI/UX Design Course -->
+    <div class="card">
+      <h2>UI / UX Design Training Course</h2>
+      <p>
+        Completed a certified <b>UI / UX Design Course</b> at the <b>China Studies Center</b>, University of Sulaimani.  
+        Learned key design principles, wireframing, and usability testing using <b>Figma</b> and <b>Adobe XD</b>.
+      </p>
+      <div class="certificate-img">
+        <img src="uxui.jpg" alt="UI UX Design Certificate">
+        <div class="caption">Certificate of Completion – UI/UX Design Course, University of Sulaimani</div>
+      </div>
+    </div>
+
+    <!-- Cyber Security -->
+    <div class="card">
+      <h2>Basic Cyber Security Certification</h2>
+      <p>
+        Earned a <b>Basic Cyber Security Certificate</b> after completing a specialized training focused on  
+        <b>network security, password safety, data privacy, and cyber awareness</b>.  
+        Strengthened understanding of defensive security principles and system protection basics.
+      </p>
+      <div class="certificate-img">
+        <img src="certificates/cybersecurity.jpg" alt="Cyber Security Certificate">
+        <div class="caption">Certificate of Achievement – Basic Cyber Security Course</div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    // Animate cards when they come into view
+    const cards = document.querySelectorAll(".card");
+    function revealCards() {
+      const triggerBottom = window.innerHeight * 0.85;
+      cards.forEach(card => {
+        const top = card.getBoundingClientRect().top;
+        if (top < triggerBottom) card.classList.add("show");
+      });
+    }
+    window.addEventListener("scroll", revealCards);
+    window.addEventListener("load", revealCards);
+  </script>
+</body>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Post Office Management System (C# Desktop App)</title>
+
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #0d1117;
+      color: #ddd;
+      margin: 0;
+      padding: 30px;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    a.back {
+      color: #00aaff;
+      text-decoration: none;
+      font-size: 15px;
+      display: inline-block;
+      margin-bottom: 25px;
+      transition: color 0.3s;
+    }
+    a.back:hover { color: #007bff; }
+
+    .container {
+      max-width: 950px;
+      margin: auto;
+      background-color: #111827;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0, 123, 255, 0.15);
+      animation: fadeInUp 1s ease forwards;
+    }
+
+    h1, h3 {
+      color: #00aaff;
+      margin-top: 0;
+    }
+
+    p, li {
+      line-height: 1.7;
+      color: #ccc;
+    }
+
+    ul {
+      margin-left: 20px;
+    }
+
+    .team {
+      background-color: #1a2234;
+      padding: 12px 15px;
+      border-left: 4px solid #007bff;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+
+    .tech {
+      background: #1a2234;
+      display: inline-block;
+      color: #cfe9ff;
+      padding: 6px 10px;
+      border-radius: 8px;
+      margin: 5px 5px 0 0;
+      font-size: 14px;
+    }
+
+    /* ==== Unified Gallery Design ==== */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+      justify-items: center;
+    }
+
+    .gallery-item {
+      background: #000;
+      border-radius: 15px;
+      border: 3px solid #007bff;
+      padding: 8px;
+      overflow: hidden;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      opacity: 0;
+      transform: translateY(40px);
+    }
+
+    .gallery-item.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .gallery-item img {
+      width: 100%;
+      border-radius: 10px;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-item:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 0 25px rgba(0, 123, 255, 0.35);
+    }
+
+    .gallery-item:hover img {
+      transform: scale(1.05);
+    }
+
+    .caption {
+      font-size: 14px;
+      color: #aaa;
+      margin-top: 10px;
+      text-align: center;
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+  <a href="../Project.html" class="back">← Back to Projects</a>
+
+  <div class="container">
+    <h1>Post Office Management System (C# Desktop Application)</h1>
+
+    <div class="team">
+      <p><b>Developer:</b> Shakar Tahsin Sadiq</p>
+      <p><b>Platform:</b> Windows Desktop (C# – .NET Framework)</p>
+    </div>
+
+    <p>
+      The <b>Post Office Management System</b> is a complete <b>C# desktop application</b> designed to automate postal operations — including 
+      <b>mail registration, tracking, employee management, and financial records</b>.  
+      This project modernizes the postal workflow, replacing paperwork with a digital and efficient interface.
+    </p>
+
+    <h3>Project Overview</h3>
+    <p>
+      The system enables users to register new parcels, update delivery statuses, manage customers and employees, 
+      and generate printable reports. Its connected database ensures that all postal information — from sender details 
+      to package delivery — remains accurate, secure, and easily accessible.
+    </p>
+
+    <h3>Features</h3>
+    <ul>
+      <li>Mail and parcel registration with auto-generated tracking numbers</li>
+      <li>Customer and employee database with profile management</li>
+      <li>Parcel status updates and delivery reports</li>
+      <li>Transaction records and financial summaries</li>
+      <li>Role-based authentication for admin and users</li>
+      <li>Report generation via Crystal Reports</li>
+    </ul>
+
+    <h3>System Interface Gallery</h3>
+    <div class="gallery">
+      <div class="gallery-item"><img src="log.jpg" alt="Login Interface"></div>
+      <div class="gallery-item"><img src="ho.jpg" alt="Dashboard"></div>
+      <div class="gallery-item"><img src="send.jpg" alt="Send Parcel Window"></div>
+      <div class="gallery-item"><img src="item.jpg" alt="Items Management"></div>
+      <div class="gallery-item"><img src="reci.jpg" alt="Receiver Form"></div>
+      <div class="gallery-item"><img src="tras.jpg" alt="Transaction Form"></div>
+      <div class="gallery-item"><img src="bini.jpg" alt="Report Section"></div>
+    </div>
+    <div class="caption">Figure 1: Main windows and forms of the C# Post Office System</div>
+
+    <h3>Technologies & Tools</h3>
+    <div>
+      <span class="tech">C#</span>
+      <span class="tech">Windows Forms</span>
+      <span class="tech">.NET Framework</span>
+      <span class="tech">SQL Server</span>
+      <span class="tech">Visual Studio</span>
+      <span class="tech">Crystal Reports</span>
+    </div>
+
+    <h3>Database Design</h3>
+    <p>
+      The system uses a relational <b>SQL Server database</b> that links customers, employees, parcels, and transactions.  
+      Stored procedures and triggers ensure consistency while optimizing query performance for data retrieval.
+    </p>
+
+    <div class="gallery">
+      <div class="gallery-item"><img src="postoffice_db.jpg" alt="Database Diagram"></div>
+    </div>
+    <div class="caption">Figure 2: Entity relationship diagram of the database</div>
+
+    <h3>Results & Benefits</h3>
+    <p>
+      The system reduces manual effort, increases tracking accuracy, and provides easy access to reports.  
+      It's particularly effective for small and medium postal branches aiming to digitize their workflow.
+    </p>
+
+    <h3>Future Enhancements</h3>
+    <ul>
+      <li>Integration with online APIs for real-time postal tracking</li>
+      <li>Mobile version using Xamarin or .NET MAUI</li>
+      <li>Automated email and SMS notifications for deliveries</li>
+    </ul>
+
+    <h3>Conclusion</h3>
+    <p>
+      This project highlights the versatility of <b>C# desktop development</b> in real-world applications.  
+      The Post Office Management System delivers a reliable, scalable, and practical solution for modern postal management.
+    </p>
+  </div>
+
+  <script>
+    // Animate images on scroll
+    const items = document.querySelectorAll(".gallery-item");
+    function revealImages() {
+      const trigger = window.innerHeight * 0.85;
+      items.forEach(item => {
+        const top = item.getBoundingClientRect().top;
+        if (top < trigger) item.classList.add("show");
+      });
+    }
+    window.addEventListener("scroll", revealImages);
+    window.addEventListener("load", revealImages);
+  </script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wireless Security Simulation — Educational (ESP8266)</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #0d1117;
+      color: #ddd;
+      margin: 0;
+      padding: 30px;
+    }
+
+    a.back {
+      color: #00aaff;
+      text-decoration: none;
+      font-size: 15px;
+      display: inline-block;
+      margin-bottom: 25px;
+      transition: color 0.3s;
+    }
+    a.back:hover { color: #007bff; }
+
+    .container {
+      max-width: 950px;
+      margin: auto;
+      background-color: #111827;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0,123,255,0.12);
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity .9s ease, transform .9s ease;
+    }
+    .container.show { opacity:1; transform: translateY(0); }
+
+    h1 { color: #00aaff; margin-top: 0; }
+    h3 { color: #00aaff; margin-top: 22px; }
+
+    p, li { line-height: 1.7; color: #ccc; font-size: 15px; }
+    ul { margin-left: 20px; }
+
+    .badge {
+      display: inline-block;
+      background: #1a2234;
+      color: #cfe9ff;
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-weight: 600;
+      margin-right: 8px;
+      font-size: 13px;
+    }
+
+    .ethics {
+      background: #2b313f;
+      color: #ffdede;
+      border-left: 4px solid #ff6b6b;
+      padding: 12px;
+      border-radius: 8px;
+      margin-bottom: 18px;
+    }
+
+    .tech { display:inline-block; background:#1a2234; color:#cfe9ff; padding:6px 10px; border-radius:8px; margin:6px 6px 0 0; font-size:13px; }
+
+    .gallery { display:flex; gap:12px; flex-wrap:wrap; margin-top:14px; justify-content:center; }
+    .gallery img { width:280px; border-radius:10px; box-shadow:0 0 14px rgba(0,123,255,0.12); }
+
+    .callout {
+      background:#0f1720;
+      border-left: 4px solid #00aaff;
+      padding:12px;
+      border-radius:8px;
+      color:#cfe9ff;
+      margin:14px 0;
+    }
+  </style>
+</head>
+<body>
+  <a class="back" href="../Project.html">← Back to Projects</a>
+
+  <div class="container" id="main">
+    <h1>Wireless Security Simulation — Educational Assessment (ESP8266)</h1>
+
+    <div class="ethics">
+      <strong>Ethics & legal notice:</strong> This entry documents a controlled, educational lab simulation performed for research and learning. It does not provide operational instructions, attack code, or step-by-step procedures. All experiments were conducted using consenting test devices in an isolated environment. Never perform offensive testing on networks or devices without explicit written permission and in compliance with local law.
+    </div>
+
+    <p>
+      <span class="badge">Type</span> Security assessment / lab simulation &nbsp;
+      <span class="badge">Year</span> 2023
+    </p>
+
+    <h3>Project Overview</h3>
+    <p>
+      In a supervised laboratory setting I performed an educational simulation to study wireless threats and defenses.
+      The exercise used <strong>two ESP8266</strong> microcontroller boards as controlled test artifacts: one to emulate a deceptive wireless artifact for awareness demonstrations, and one to simulate signal disturbance effects in a confined lab range.
+      The emphasis throughout was on safe, ethical research and on extracting defensive lessons rather than on providing operational or harmful details.
+    </p>
+
+    <h3>Objectives</h3>
+    <ul>
+      <li>Demonstrate the user-facing risks associated with deceptive wireless artifacts in a controlled, educational environment.</li>
+      <li>Observe how signal disturbance affects connectivity and how robust network configurations can mitigate impact.</li>
+      <li>Produce practical defensive recommendations for users and small network administrators.</li>
+    </ul>
+
+    <h3>Methodology (Non-actionable Summary)</h3>
+    <p>
+      Experiments were executed in an isolated test range using only lab-owned equipment and consenting test devices. Two ESP8266 boards were used as benign test artifacts to illustrate concepts; no configuration steps, code samples, or attack procedures are provided here. The study prioritized safety, repeatability, and ethics.
+    </p>
+
+    <h3>Key Findings</h3>
+    <ul>
+      <li>Many users connect to familiar or open networks without verifying authenticity — targeted user training materially reduces risky behavior.</li>
+      <li>Simple monitoring and anomaly detection can identify many deceptive access attempts (duplicate SSIDs, sudden signal changes).</li>
+      <li>Proper channel planning, access point placement, and fallback connectivity improve resilience against interference-like events in small networks.</li>
+    </ul>
+
+    <h3>Defensive Recommendations</h3>
+    <ul>
+      <li><strong>User awareness:</strong> Instruct users to verify SSIDs, prefer secured networks, and avoid entering credentials on unknown pages.</li>
+      <li><strong>Monitoring:</strong> Use detection that flags unexpected SSID duplication or sudden RSSI changes.</li>
+      <li><strong>Harden configuration:</strong> Use WPA2/WPA3 and avoid open networks for sensitive activities when possible.</li>
+      <li><strong>Incident procedure:</strong> Maintain a response plan for suspected wireless incidents.</li>
+    </ul>
+
+    <div class="callout">
+      <strong>Responsible disclosure:</strong> If you find a real vulnerability, report it to the relevant owner/operator or follow a coordinated disclosure process. Do not publish exploit steps or use findings to harm others.
+    </div>
+
+    <h3>Technologies (high-level)</h3>
+    <div style="margin-top:10px;">
+      <span class="tech">ESP8266 (research hardware)</span>
+      <span class="tech">Wi-Fi protocols (studied)</span>
+      <span class="tech">Network monitoring (concepts)</span>
+    </div>
+
+    <h3>My Role</h3>
+    <p>
+      I designed and conducted the controlled simulation, recorded user behavior and system observations, analyzed results, and prepared defensive recommendations. The work emphasized ethics, user safety, and practical mitigations for small networks and educational contexts.
+    </p>
+
+    <h3>Gallery & Diagrams</h3>
+    <div class="gallery">
+      <!-- Replace placeholders with your own photos -->
+      <img src="ESP8266.JPG" alt="Lab setup (educational)">
+      <img src="signaldiagram.jpg" alt="High-level diagram">
+    </div>
+
+    <h3>Notes</h3>
+    <p>
+      This page is intended to demonstrate security awareness and promote defensive practices. If you want this page to show your actual photos or diagrams, upload them here and I’ll insert them. I can also add a short printable “wireless security checklist” for training if you’d like.
+    </p>
+  </div>
+
+  <script>
+    // reveal container on load (small motion)
+    window.addEventListener('load', () => {
+      document.getElementById('main').classList.add('show');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Li-Fi Voice Transfer Through Solar Panel</title>
+  <style>
+    :root{
+      --bg: #0d1117;
+      --card: #111827;
+      --muted: #ccc;
+      --accent: #00aaff;
+      --accent-2: #007bff;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: var(--bg);
+      color: #ddd;
+      margin: 0;
+      padding: 30px;
+    }
+
+    a.back {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 15px;
+      display: inline-block;
+      margin-bottom: 20px;
+      transition: color 0.2s;
+    }
+    a.back:hover { color: var(--accent-2); }
+
+    .container {
+      max-width: 960px;
+      margin: auto;
+      background-color: var(--card);
+      padding: 36px;
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0,123,255,0.12);
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity .9s ease, transform .9s ease;
+    }
+    .container.show { opacity:1; transform: translateY(0); }
+
+    h1 { color: var(--accent); margin-top: 0; font-size: 26px; }
+    h3 { color: var(--accent); margin-top: 22px; }
+
+    p, li { color: #ccc; line-height: 1.7; font-size: 15px; }
+    ul { margin-left: 20px; }
+
+    .tech { display:inline-block; background:#1a2234; color:#cfe9ff; padding:6px 10px; border-radius:8px; margin:6px 6px 0 0; font-size:13px; }
+
+    .components-gallery {
+      display:flex;
+      flex-wrap:wrap;
+      gap:12px;
+      margin-top:12px;
+      justify-content:center;
+    }
+    .components-gallery img {
+      width:160px;
+      border-radius:8px;
+      box-shadow:0 6px 18px rgba(0,123,255,0.08);
+    }
+
+    .diagram {
+      text-align:center;
+      margin-top:14px;
+    }
+    .diagram img {
+      max-width:90%;
+      border-radius:10px;
+      box-shadow:0 8px 24px rgba(0,123,255,0.08);
+    }
+
+    .gallery {
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+      justify-content:center;
+      margin-top:12px;
+    }
+    .gallery img {
+      width:280px;
+      border-radius:10px;
+      box-shadow:0 8px 24px rgba(0,123,255,0.08);
+    }
+
+    .callout {
+      background:#0f1720;
+      border-left: 4px solid var(--accent);
+      padding:12px;
+      border-radius:8px;
+      color:#cfe9ff;
+      margin:16px 0;
+    }
+
+    @media (max-width:640px){
+      .components-gallery img { width:120px; }
+      .gallery img { width:100%; }
+      .container { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="back" href="../Project.html">← Back to Projects</a>
+
+  <div class="container" id="main">
+    <h1>Li-Fi Voice Transfer Through Solar Panel</h1>
+
+    <p>
+      This project explores a creative, energy-aware approach to short-range wireless communication using visible light (Li-Fi)
+      with the additional concept of harvesting energy from light (solar panel) as part of the receiver system. The demonstration focuses on
+      transmitting simple voice data (audio) over light in a lab setting and studying how solar harvesting can be integrated into low-power receivers.
+    </p>
+
+    <h3>Objectives</h3>
+    <ul>
+      <li>Demonstrate voice/audio transfer using visible-light communication (Li-Fi) in a controlled environment.</li>
+      <li>Investigate how a solar panel used as a photodiode/receiver can simultaneously harvest energy and detect signal variations.</li>
+      <li>Measure signal quality, latency, and practical limitations for simple voice transmission at short distances.</li>
+      <li>Highlight design considerations for low-power, energy-harvesting IoT nodes using light-based comms.</li>
+    </ul>
+
+    <h3>Technologies & Tools</h3>
+    <div style="margin-top:8px;">
+      <span class="tech">Visible-light comms (Li-Fi)</span>
+      <span class="tech">LED transmitters</span>
+      <span class="tech">Photodiode / Solar panel (receiver)</span>
+      <span class="tech">Audio codec / preamp</span>
+      <span class="tech">Microcontroller (Arduino / ESP family)</span>
+    </div>
+
+    <h3>High-level Concept / Working Principle</h3>
+    <p>
+      LEDs modulate light intensity to carry audio information at a rate perceivable by an electronic receiver (not by the human eye).
+      A photodiode or small solar panel captures the varying light, producing an electrical signal that can be conditioned and converted back
+      into audio. The system is evaluated for short-range indoor use, focusing on signal clarity, ambient-light tolerance, and trade-offs
+      between energy harvesting and signal sensitivity.
+    </p>
+
+    <h3>Hardware Components (example)</h3>
+    <ul>
+      <li>High-brightness LED array (transmitter)</li>
+      <li>Lens / optics for focusing emission</li>
+      <li>Photodiode or small photovoltaic cell (receiver)</li>
+      <li>Audio preamplifier and filtering stage</li>
+      <li>Microcontroller for modulation/demodulation</li>
+      <li>Power regulation and optional solar-charge circuitry</li>
+    </ul>
+
+    <div class="components-gallery" aria-label="components">
+      <!-- replace with your images -->
+      <img src="led.jpg" alt="LED transmitter">
+      <img src="solar.jpg" alt="Photodiode / solar panel">
+      <img src="spikear.jpg" alt="Audio preamp">
+      <img src="auux.jpg" alt="Microcontroller board">
+    </div>
+    <div style="text-align:center;color:#aaa;font-size:14px;margin-top:8px;">Figure 1 — Key components (replace with your photos)</div>
+
+    <h3>Block Diagram</h3>
+    <p>
+      The block diagram shows the audio input, modulation stage driving the LED transmitter, optical transmission path, and the
+      receiver chain where the photodiode/solar cell converts light back to an electrical signal, which is filtered, amplified and decoded.
+    </p>
+    <div class="diagram">
+      <img src="lifidiagram.jpg" alt="Block diagram for Li-Fi voice transfer">
+      <div style="color:#aaa;font-size:14px;margin-top:8px;">Figure 2 — Block diagram (replace with your diagram)</div>
+    </div>
+
+    <h3>Implementation Notes (high-level, non-actionable)</h3>
+    <p>
+      The project was implemented as a lab demonstration: audio was acquired, conditioned, and used to modulate LED intensity.
+      On the receiver side, a photodiode or small photovoltaic cell sensed the variations, and amplification plus filtering recovered the audio.
+      Tests measured clarity, ambient-light interference, and how much energy the receiver could harvest while still sensing the signal.
+      Implementation details and tuning parameters are intentionally omitted here — focus is on results and design lessons.
+    </p>
+
+    <h3>Results & Observations</h3>
+    <ul>
+      <li>Short-range voice transfer was feasible in controlled indoor lighting with good line-of-sight and proper filtering.</li>
+      <li>Ambient light (sunlight / strong indoor lighting) reduces SNR and requires filtering or increased modulation depth.</li>
+      <li>Using a solar panel for both harvesting and reception is promising for ultra-low-power nodes, but trade-offs exist: larger panels harvest more energy but are less sensitive to fast variations without proper circuitry.</li>
+      <li>Latency for simple modulation/demodulation remained low enough for conversational audio in tests with optimized signal chain.</li>
+    </ul>
+
+    <h3>Challenges & Limitations</h3>
+    <ul>
+      <li>Line-of-sight requirement — obstacles severely degrade the signal.</li>
+      <li>Ambient light noise — needs good optical filtering and signal conditioning.</li>
+      <li>Energy-harvesting vs sensitivity trade-off — requires careful circuit design.</li>
+      <li>Range is limited compared with RF; suitable for short distances and niche IoT scenarios.</li>
+    </ul>
+
+    <h3>Future Improvements</h3>
+    <ul>
+      <li>Design improved optical filters and shielding to operate in higher ambient light.</li>
+      <li>Use modulation schemes with better noise immunity and error correction for audio data.</li>
+      <li>Optimize solar-receiver electronics so harvesting and reception can coexist more effectively.</li>
+      <li>Explore hybrid systems combining Li-Fi for high-security local comms with RF fallback for range.</li>
+    </ul>
+
+    <h3>Gallery</h3>
+    <div class="gallery">
+      <img src="lifi.jpg" alt="Li-Fi prototype front view">
+    </div>
+
+    <div class="callout">
+      <strong>Note:</strong> This page documents a research demonstration and high-level findings only. If you plan to pursue similar experiments, ensure you follow safety, legal and ethical guidelines and test in controlled environments.
+    </div>
+  </div>
+
+  <script>
+    // small entrance motion: reveal container on load
+    window.addEventListener('load', () => {
+      document.getElementById('main').classList.add('show');
+    });
+  </script>
+</body>
+</html>
